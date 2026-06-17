@@ -9,6 +9,8 @@ function App() {
   return (
     <div style={styles.app}>
 
+
+
       {mostrarModal && (
         <div style={styles.overlay}>
           <div style={styles.modal}>
@@ -16,7 +18,7 @@ function App() {
             <h2 style={styles.modalTitulo}>¡Bienvenido a Buses del Sur!</h2>
             <p style={styles.modalTexto}>
               Encuentra los mejores pasajes al sur de Chile.<br />
-              Seguridad, comodidad y los mejores precios te esperan.
+              Seguridad, comodidad y los  mejores precios te esperan.
             </p>
             <button style={styles.boton} onClick={() => setMostrarModal(false)}>
               Ver pasajes disponibles
